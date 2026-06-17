@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>West Family Express</title>
+    </head>
+    <style>
+            body {
+                font-family: Arial, san-serif, cursive;
+                text-align: center;
+                margin: 50px;
+            
+            }
+    h1 {
+        color: #B0E0E6;
+        background-color:black;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+    
+    }
+
+    </style>
+    </head>
+
+    <h1>Welcome to West Family Express!</h1>
+    <p>I made this buisness with my passion of cutting yards to make them beautiful. Hopefully this buisness blooms with support and amazingly cut yards.</p>
+
+    <button onclick="sayHello()">Click Me</button>
+
+    <script>
+        function sayHello() {
+            alert("Hello, welcome!");
+        }
+    </script>
+
+    <section id="gallery">
+        <h2>Our Lawn Care Services</h2>
+
+        <img src="lawn1.jpg" alt="Freshly mowed lawn" width="350">
+        
+    </section>
+
+    <section id="gallery">
+        <img src="lawn2.jpg" alt="Freshly cut" width="350">
+    </section>
+
+</body>
+</html>
